@@ -9,6 +9,8 @@ GitHub Pages 可直接部署的靜態網站，用來說明 SCADA / BASECOM / Cab
 - `script.js`：Prompt 複製功能、載入並渲染 `data/*.json`
 - `data/index.json`：資料集索引（新增 Cable Tray、配管、淨距、BASECOM 等資料時的入口）
 - `data/pull-box.json`：拉線箱規範查核資料（skill `xdmrt-pullbox-requirements`）
+- `data/evidence-cards.json`：證據卡片（規範與數值、圖面與模型檢查、送審注意事項），每張附來源、來源判定、適用情境與使用界線
+- `tools/validate_cards.py`：證據卡片資料檢查（僅用 Python 標準函式庫）
 
 ## 資料架構
 
@@ -17,6 +19,19 @@ GitHub Pages 可直接部署的靜態網站，用來說明 SCADA / BASECOM / Cab
 - 新的 evidence 類別，請優先新增 `data/<name>.json` 並登錄到 `data/index.json`，不要把大量規則直接硬寫進 HTML。
 - 資料狀態必須保留原意：CONFLICT / TBD / needs-review 不得自行改成 confirmed；「未找到」不等於「不存在」，不得自行補值。
 - 目前 `data/pull-box.json` 只是 skill 摘要資料，不是 94 條規則全文；規則全文與逐條 evidence 仍以 skill 的 `rules.json` 為準，日後匯入時再另訂 evidence schema。
+
+## 證據卡片（`data/evidence-cards.json`）
+
+- 每張卡片欄位：`id`、`category`、`title`、`content`、`values`（選填）、`source_verdict`（來源自己的判定，原文保留）、`status`、`applies_when`、`limits`、`next_action`（選填）、`sources[{ref, locator, cited_original}]`。
+- `sources` 為來源清單；卡片的 `ref` 必須對應其中一筆。
+- 目前卡片全部轉錄自二手整理資料，`status` 只能使用 `allowed_status`（CONFLICT / TBD / UNVERIFIED / MEASUREMENT REQUIRED / SOURCE CHECK REQUIRED），不得標 PASS / FAIL / CONFIRMED。回查原文後若要升級狀態，需另行調整資料層級與檢查規則。
+- 公開版不放個人姓名、本機磁碟路徑與金額；驗證腳本會擋下磁碟路徑與金額字樣。
+
+新增或修改卡片後執行：
+
+```bash
+python tools/validate_cards.py
+```
 
 ## 本機預覽
 

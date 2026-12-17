@@ -112,6 +112,44 @@
       </div>
     </section>
 
+    <section id="cards" class="section" aria-labelledby="ecTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker" id="ecKicker">Evidence Cards</span>
+          <h2 id="ecTitle">證據卡片</h2>
+          <p id="ecIntro"></p>
+        </div>
+
+        <p id="ecStatus" class="pb-status" role="status" hidden></p>
+        <noscript><p class="pb-status">此區塊需要 JavaScript 載入 data/evidence-cards.json。</p></noscript>
+
+        <aside class="card notice ec-tier">
+          <h3>證據層級</h3>
+          <p id="ecTierRule"></p>
+          <p class="status-note" id="ecRedaction"></p>
+        </aside>
+
+        <div class="ec-toolbar">
+          <div class="ec-filters" id="ecCategoryFilters" role="group" aria-label="依類別篩選"></div>
+          <div class="ec-filters" id="ecStatusFilters" role="group" aria-label="依狀態篩選"></div>
+          <input id="ecSearch" class="ec-search" type="search" placeholder="搜尋標題、內容、來源…" aria-label="搜尋卡片" />
+        </div>
+        <p class="status-note" id="ecCount" aria-live="polite"></p>
+
+        <div class="ec-grid" id="ecGrid"></div>
+
+        <details class="card ec-sources">
+          <summary>來源清單</summary>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>來源</th><th>類型</th><th>日期</th><th>來源內引用的原始文件</th></tr></thead>
+              <tbody id="ecSourceRows"></tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
     <section class="section alt">
       <div class="wrap">
         <div class="section-head">

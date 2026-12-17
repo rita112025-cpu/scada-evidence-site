@@ -5,6 +5,12 @@
       "title": "拉線箱規範查核",
       "file": "data/pull-box.json",
       "skill": "xdmrt-pullbox-requirements"
+    },
+    {
+      "id": "evidence-cards",
+      "title": "證據卡片：規範、圖面檢查、送審注意事項",
+      "file": "data/evidence-cards.json",
+      "skill": null
     }
   ]
 }
