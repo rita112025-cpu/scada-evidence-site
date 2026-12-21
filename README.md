@@ -24,7 +24,9 @@ GitHub Pages 可直接部署的靜態網站，用來說明 SCADA / BASECOM / Cab
 
 - 每張卡片欄位：`id`、`category`、`title`、`content`、`values`（選填）、`source_verdict`（來源自己的判定，原文保留）、`status`、`applies_when`、`limits`、`next_action`（選填）、`sources[{ref, locator, cited_original}]`。
 - `sources` 為來源清單；卡片的 `ref` 必須對應其中一筆。
-- 目前卡片全部轉錄自二手整理資料，`status` 只能使用 `allowed_status`（CONFLICT / TBD / UNVERIFIED / MEASUREMENT REQUIRED / SOURCE CHECK REQUIRED），不得標 PASS / FAIL / CONFIRMED。回查原文後若要升級狀態，需另行調整資料層級與檢查規則。
+- 卡片原本轉錄自二手整理資料；2026-12-18 已逐張回查原文。`status` 只能使用 `allowed_status`（CONFLICT / TBD / UNVERIFIED / MEASUREMENT REQUIRED / SOURCE CHECK REQUIRED / SOURCE CHECKED），不得標 PASS / FAIL / CONFIRMED。
+- `SOURCE CHECKED`：主張已和原文逐項核對、結果一致，且卡片 `sources` 附原文位置（文件編號＋章節＋PDF 頁碼）。它只代表「原文確實這樣寫」，不代表業主或廠商核准。原文缺件或只能部分驗證的卡片不得標 SOURCE CHECKED。
+- 原文來源的 `id` 以 `ORIG-` 開頭（業主、廠商發行文件），內部彙整表以 `INT-` 開頭；SoW 以 V6（Revision 005）為比對基準。
 - 公開版不放個人姓名、本機磁碟路徑與金額；驗證腳本會擋下磁碟路徑與金額字樣。
 
 新增或修改卡片後執行：
