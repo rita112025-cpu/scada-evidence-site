@@ -95,7 +95,8 @@ const EC_STATUS_CLASS = {
   TBD: 'src',
   'SOURCE CHECK REQUIRED': 'src',
   'MEASUREMENT REQUIRED': 'measure',
-  UNVERIFIED: 'unv'
+  UNVERIFIED: 'unv',
+  'SOURCE CHECKED': 'pass'
 };
 
 function ecChip(label, value, group, active) {

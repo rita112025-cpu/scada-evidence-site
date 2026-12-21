@@ -1,10 +1,10 @@
 {
   "dataset": "evidence-cards",
-  "generated": "2026-12-17",
-  "kicker": "Evidence Cards · 2026-12-17",
+  "generated": "2026-12-18",
+  "kicker": "Evidence Cards · 2026-12-18",
   "intro": "把機房配置規範、圖面檢查項目與送審注意事項整理成卡片。每張卡片都附來源、來源原本的判定、適用情境與使用界線。",
-  "tier_rule": "本批卡片全部轉錄自二手整理資料（AI 產出的報告、簡報與會議紀錄），本站沒有回查業主需求書、SoW 或原廠 PDF 原文。因此卡片狀態最高只標到 SOURCE CHECK REQUIRED，不標 PASS / FAIL；來源報告自己的判定保留在「來源判定」欄。",
-  "redaction_note": "公開網站版本已省略：個人姓名、本機磁碟路徑、BoQ 金額。完整內容請回查對應來源。",
+  "tier_rule": "卡片原本轉錄自二手整理資料（AI 產出的報告、簡報與會議紀錄）。2026-12-18 已逐張回查原文：主張與原文逐項一致、且附原文位置的卡片標 SOURCE CHECKED（已回查原文）；這只代表「原文確實這樣寫」，不代表業主或廠商核准，所以本站仍不使用 PASS / FAIL / CONFIRMED。原文缺件或只能部分驗證的卡片維持原狀態。SoW 以 V6（Revision 005）為比對基準。來源報告自己的判定保留在「來源判定」欄。",
+  "redaction_note": "公開網站版本已省略：個人姓名、本機磁碟路徑與資料夾名稱、BoQ 金額。原文位置只寫文件編號、章節與 PDF 頁碼。",
   "categories": [
     { "id": "spec", "label": "規範與數值" },
     { "id": "drawing", "label": "圖面與模型檢查" },
@@ -15,7 +15,8 @@
     "TBD",
     "UNVERIFIED",
     "MEASUREMENT REQUIRED",
-    "SOURCE CHECK REQUIRED"
+    "SOURCE CHECK REQUIRED",
+    "SOURCE CHECKED"
   ],
   "sources": [
     {
@@ -52,6 +53,111 @@
       "kind": "會議紀錄（檔內日期標示「待確認」）",
       "date": "2026-10-14（待確認）",
       "cites": "BIM 會議（模型交付與 SCADA 建模作業協調）"
+    },
+    {
+      "id": "ORIG-RFP2",
+      "title": "業主需求書(一) 第2冊 整體服務需求及規定",
+      "kind": "業主原文（契約文件）",
+      "date": "—",
+      "cites": "4.2.1(10) 機房內通道與設備間距原則 A–J"
+    },
+    {
+      "id": "ORIG-RFP3",
+      "title": "業主需求書(二) 第3冊 機電系統功能規範",
+      "kind": "業主原文（契約文件）",
+      "date": "—",
+      "cites": "第3章 第(12)款、3.5.1；第6章 6.2(6)、6.3(3)"
+    },
+    {
+      "id": "ORIG-SOW6",
+      "title": "Installation SoW V6（Document 70003666-528-19900-0241，Revision 005）",
+      "kind": "廠商原文（本站比對基準版）",
+      "date": "—",
+      "cites": "Appendix D 機櫃、Appendix E 工作站、Appendix F UPS"
+    },
+    {
+      "id": "ORIG-SOW4",
+      "title": "Installation SoW V4（Revision 002）",
+      "kind": "廠商原文（舊版，僅供對照）",
+      "date": "—",
+      "cites": "Appendix D 機櫃"
+    },
+    {
+      "id": "ORIG-ESC0002",
+      "title": "XDMRT-TK01-EQD-ESC-0002 詳細設備技術規格（A 版 Resubmission）及附錄",
+      "kind": "廠商送審文件",
+      "date": "—",
+      "cites": "§3.9 RTU、§3.13 機櫃；附錄 H RTU、J 交換器、L 機櫃、M 突波保護器"
+    },
+    {
+      "id": "ORIG-ESC0007",
+      "title": "XDMRT-TK01-EQD-ESC-0007-A 設備目錄、樣品及圖解零件清單",
+      "kind": "廠商送審文件（審查欄未勾選）",
+      "date": "2026-03-24",
+      "cites": "表 3-2 設備數量"
+    },
+    {
+      "id": "ORIG-DDR0005",
+      "title": "XDMRT-TK01-DDR-ESC-0005-A 細設計算與圖紙-主控台 及附錄 A",
+      "kind": "廠商送審文件（A 版 Draft）",
+      "date": "2026-05",
+      "cites": "附錄 A Console Drawings"
+    },
+    {
+      "id": "ORIG-ESC0016",
+      "title": "XDMRT-TK01-EQD-ESC-0016-A 硬體規格",
+      "kind": "廠商送審文件",
+      "date": "—",
+      "cites": "引用文件清單（提及 DDR-ESC-0007）"
+    },
+    {
+      "id": "ORIG-PLN0008",
+      "title": "XDMRT-TK01-PLN-ESC-0008-A 電纜與光纖配置計畫",
+      "kind": "廠商送審文件",
+      "date": "—",
+      "cites": "引用文件清單（提及 DDR-ESC-0007）"
+    },
+    {
+      "id": "ORIG-BOQ",
+      "title": "Installation RFP BoQ - xidong SCADA v4_v0817v2.xlsx",
+      "kind": "報價原檔（本站不轉錄金額）",
+      "date": "—",
+      "cites": "「Xidong」工作表的公式與列標籤"
+    },
+    {
+      "id": "INT-DM",
+      "title": "Xidong Phase 1 SCADA Installation Design Matrix（設計矩陣）",
+      "kind": "內部彙整表（表頭依據 SoW Revision 001）",
+      "date": "2026-09-04",
+      "cites": "總覽表；機架與工作站；電力與 UPS 配電"
+    },
+    {
+      "id": "INT-BIM",
+      "title": "0919 SCADA 彙整 BIM 設計對照表（BIM 表）",
+      "kind": "內部彙整表",
+      "date": "—",
+      "cites": "機櫃規格與位置配置表"
+    },
+    {
+      "id": "INT-QTY",
+      "title": "SCADA 數量統計",
+      "kind": "內部工作檔",
+      "date": "—",
+      "cites": "「SCADA Eqiup」工作表"
+    },
+    {
+      "id": "INT-CALC",
+      "title": "SCADA 系統電力纜線線徑與配管重新計算對照表（僅文字匯出檔）",
+      "kind": "內部重新計算／建議表",
+      "date": "—",
+      "cites": "UPS 容量重新建議總表與各站明細"
+    },
+    {
+      "id": "INT-SB12",
+      "title": "SB12 SCADA 系統 UPS 與纜線配管設計對照表（僅文字匯出檔）",
+      "kind": "內部對照表（外部參考，非契約）",
+      "date": "—",
+      "cites": "拉線箱與車站高度建置規範"
     }
   ],
   "cards": [
@@ -59,7 +165,7 @@
       "id": "SPEC-01",
       "category": "spec",
       "title": "機房機櫃間距最小值",
-      "content": "簡報整理出 8 項機房機櫃間距最小值，並註記這些是契約明確寫出的數字，適用於包含 SCADA 在內的機房。",
+      "content": "第2冊 4.2.1(10) 列出機房（條文明列包含 SCADA）內通道與設備間距原則 A–J，其中 8 項是距離最小值。本站已逐項回查，數值與單位都和原文一致。",
       "values": [
         { "item": "兩相對機櫃正面之間", "value": "1.5 m", "condition": "相對佈置" },
         { "item": "機櫃側面距牆", "value": "0.5 m", "condition": "一般情況" },
@@ -71,15 +177,17 @@
         { "item": "搬運設備的通道淨寬", "value": "1.5 m", "condition": "搬運動線" }
       ],
       "source_verdict": "簡報註記：契約明確寫出的數字",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "SOURCE CHECKED",
       "applies_when": "機房（含 SCADA）機櫃平面佈置、圖面間距標註、送審前自檢。",
       "limits": [
-        "本站未回查第2冊原文頁碼；用於送審或施工前，需回查原 PDF 條文。",
+        "原文用語不同：A、B、C、E、G 為「不應小於」，D、H 為「不得小於」。",
+        "F（並排設備總長大於 4m 時兩側設通道）、I（前進風／後出風採面對面、背對背佈置）、J（變壓器、整流器間距表）不是本卡的距離值。",
         "側面距牆採 0.5 m 或 1.2 m 尚未確定，見 SPEC-02。",
         "伺服器機櫃寬度未定（SPEC-05），會影響間距計算。"
       ],
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「機房機櫃間距最小值」", "cited_original": "業主需求書(一) 第2冊 整體服務需求及規定，機房配置原則 A–I" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「機房機櫃間距最小值」", "cited_original": "業主需求書(一) 第2冊 整體服務需求及規定，機房配置原則 A–I" },
+        { "ref": "ORIG-RFP2", "locator": "4.2.1(10) A–H，PDF p.59（頁碼 4-6）" }
       ]
     },
     {
@@ -91,11 +199,13 @@
       "status": "TBD",
       "applies_when": "在圖面上標註機櫃 X/Y 離牆距離、決定採用值時。",
       "limits": [
-        "未確認維修測試側之前，不自行選定 0.5 m 或 1.2 m。"
+        "未確認維修測試側之前，不自行選定 0.5 m 或 1.2 m。",
+        "回查原文：0.5 m 與 1.2 m 都在 B 項（簡報寫的「B、C」中，C 是走道淨寬）；原文沒有界定哪一側算「需要維修測試」。"
       ],
       "next_action": "請業主確認哪一側的機櫃要做維修測試。",
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「X/Y 標示：三個距離就是基準點」、「下一步」第 2 項", "cited_original": "業主需求書(一) 第2冊，機房配置原則 B、C" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「X/Y 標示：三個距離就是基準點」、「下一步」第 2 項", "cited_original": "業主需求書(一) 第2冊，機房配置原則 B、C" },
+        { "ref": "ORIG-RFP2", "locator": "4.2.1(10) B 項，PDF p.59（頁碼 4-6）" }
       ]
     },
     {
@@ -108,141 +218,173 @@
       "applies_when": "決定 SCADA 機櫃前後維修淨空時。",
       "limits": [
         "不得以一般工程常識或外部參考值（例如 SPEC-07 的 800 mm）補值。",
-        "「未找到」不等於「不存在」。"
+        "「未找到」不等於「不存在」。",
+        "回查第3冊：第6章帶數字的只有 PDF p.573 的席位規定（距大螢幕通道寬度大於 2.0m、席位前後距離大於 1.6m），對象是主控台席位，不是機櫃。",
+        "第2冊 4.2.1(10) 已有適用機房（含 SCADA）的數字化間距，見 SPEC-01、SPEC-02；發 RFI 時應一併說明。"
       ],
       "next_action": "發 RFI，請業主給出 SCADA 機櫃前後的維修淨空（簡報標示 SCC-057）。",
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核：沒有 SCADA 機房的數字化維修淨空」", "cited_original": "第3冊 業主需求書(二)，第6章與送審圖說條文（原檔行 9181、9232、5318、5698）" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核：沒有 SCADA 機房的數字化維修淨空」", "cited_original": "第3冊 業主需求書(二)，第6章與送審圖說條文（原檔行 9181、9232、5318、5698）" },
+        { "ref": "ORIG-RFP3", "locator": "6.2(6) PDF p.552；第3章(12) p.272–273；6.3(3) p.557；3.5.1 p.307" }
       ]
     },
     {
       "id": "SPEC-04",
       "category": "spec",
-      "title": "供電房盤體的維修空間規定不適用 SCADA",
-      "content": "供電房盤體的操作維修空間規定只適用於共用供電房，不適用於 SCADA。",
+      "title": "供電房盤體的維修空間規定：是否適用 SCADA",
+      "content": "第3冊第3章 3.5.1（配電盤、配(分)電箱）要求廠商合理規劃各設備機房的空間，尤其與其他工程共用的設備房（設備變電站、不斷電設備室、電池室），盤體擺設時要預留操作維修空間與設備進出路徑。條文在供電系統章節，沒有提到 SCADA，也沒有數字。簡報判讀為「只適用共用供電房、不適用 SCADA」。",
       "source_verdict": "簡報判讀",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "UNVERIFIED",
       "applies_when": "避免把供電房盤體的規定套用到 SCADA 機櫃時。",
       "limits": [
-        "適用範圍是簡報的判讀，本站未回查條文原文。"
+        "回查原文：條文對象是「各設備機房」，共用設備房是用「尤其」強調，不是限定；「只適用共用供電房」與原文不一致。",
+        "原文沒有明寫「不適用 SCADA」，這是推論，未經業主確認。"
       ],
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 4 點", "cited_original": "第3冊 業主需求書(二)" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 4 點", "cited_original": "第3冊 業主需求書(二)" },
+        { "ref": "ORIG-RFP3", "locator": "3.5.1，PDF p.307（頁碼 3-41）" }
       ]
     },
     {
       "id": "SPEC-05",
       "category": "spec",
       "title": "伺服器機櫃尺寸：兩個來源不同",
-      "content": "伺服器機櫃尺寸在兩份來源中不同，簡報列為需先釐清的衝突。",
+      "content": "伺服器機櫃尺寸在兩個來源不同：SoW V6 Appendix D 的 Server and network 機櫃是 600W × 1000D × 2100H（2 架）；內部 BIM 表寫 800W × 1000D × 2000H（19 吋 42U）。簡報列為需先釐清的衝突。",
       "values": [
-        { "item": "BIM 表", "value": "800W × 1000D × 2000H", "condition": "來源 A" },
-        { "item": "SoW 附錄C", "value": "600W × 1000D × 2100H", "condition": "來源 B" }
+        { "item": "BIM 表（內部彙整表）", "value": "800W × 1000D × 2000H", "condition": "來源 A" },
+        { "item": "SoW V6 Appendix D", "value": "600W × 1000D × 2100H", "condition": "來源 B" }
       ],
       "source_verdict": "簡報列為來源衝突",
       "status": "CONFLICT",
       "applies_when": "建立 BIM 機櫃元件、計算機房間距、繪製送審設備配置圖時。",
       "limits": [
         "兩值並列，不自行選用其中一個。",
-        "寬度會改變 SPEC-01 的間距計算。"
+        "寬度會改變 SPEC-01 的間距計算。",
+        "簡報與盤點寫「SoW 附錄C」，指的是 SoW Revision 001 草稿（本站未取得）；V6 的 Appendix C 是 Project Schedule，機櫃表在 Appendix D。",
+        "BIM 表是內部彙整表，不是業主或廠商發行文件。"
       ],
       "next_action": "確認伺服器機櫃規格（寬 800 或 600 mm）。",
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「尺寸與來源衝突，需先釐清」、「下一步」第 5 項", "cited_original": "SCADA 第一輪文件盤點（FIND-020）" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「尺寸與來源衝突，需先釐清」、「下一步」第 5 項", "cited_original": "SCADA 第一輪文件盤點（FIND-020）" },
+        { "ref": "ORIG-SOW6", "locator": "Appendix D，PDF p.32" },
+        { "ref": "INT-BIM", "locator": "「機櫃規格與位置配置表」第 2、3 列" }
       ]
     },
     {
       "id": "SPEC-06",
       "category": "spec",
       "title": "RTU 機櫃尺寸與「19 吋 / 42U」",
-      "content": "RTU 機櫃外型 600×800×2100 mm 出現在多份文件。白板寫 RTU-540 / 19-inch / 42U。待確認清單指出：RTU 本體是導軌安裝的工業電腦（MOXA DRP-C100，94×130×150 mm），19 吋 / 42U 與這顆 RTU 的關聯沒有文件證實；機殼原廠規格表為 2000 mm = 42U、2200 mm = 47U，2100 mm 沒有對應值。",
+      "content": "SoW V6 Appendix D 的 RTU 機櫃是「Station server, RTU and network 600W × 1000D × 2100H」（17 架，深度 1000 為修訂值）；SoW V4、設計矩陣與內部 BIM 表寫 RTU 機櫃 600 × 800 × 2100 mm。ESC-0002 §3.13 機櫃列出 600×1000×2100 與 600×800×2100 兩種尺寸，沒有指明用途。RTU 本體是導軌安裝的工業電腦（MOXA DRP-C100，94×130×150 mm，部分型號為 60×130×150 mm）。白板寫 RTU-540 / 19-inch / 42U，本站未取得白板原檔。機殼原廠型錄的高度範圍是 1200～2200 mm（24～47U），範例 2000 mm = 42U，型錄沒有 2100 mm 的對應值。",
       "values": [
-        { "item": "Design Matrix", "value": "600W × 800D × 2100H mm", "condition": "機櫃外型尺寸" },
-        { "item": "白板照片", "value": "RTU-540 / 19-inch / 42U", "condition": "安裝寬度 / 機架容量" }
+        { "item": "SoW V6 Appendix D", "value": "600W × 1000D × 2100H mm", "condition": "RTU 機櫃，比對基準版" },
+        { "item": "SoW V4、設計矩陣、BIM 表", "value": "600W × 800D × 2100H mm", "condition": "RTU 機櫃，與 V6 不同" },
+        { "item": "白板照片", "value": "RTU-540 / 19-inch / 42U", "condition": "本站未取得原檔" }
       ],
       "source_verdict": "待確認清單 #31：仍為 NOT CONFIRMED；簡報：600×800×2100 四來源一致、無衝突",
-      "status": "TBD",
+      "status": "CONFLICT",
       "applies_when": "建立 RTU 機櫃元件、確認機架容量、繪製機櫃立面時。",
       "limits": [
-        "兩份二手資料對外型尺寸佐證來源數的描述不同（待確認清單寫兩份獨立文件，簡報寫四來源），本站不判定。",
-        "19 吋 / 42U 不得直接當作 RTU 機櫃正式規格。"
+        "佐證文件數：業主或廠商文件中，明寫 RTU 機櫃為 600×800×2100 的只有 SoW V4；ESC-0002 只列尺寸、未指明用途；設計矩陣與 BIM 表是內部彙整表。兩份二手資料說的「兩份」與「四來源」，本站不判定。",
+        "19 吋 / 42U 不得直接當作 RTU 機櫃正式規格。",
+        "本站的計數範圍只到已取得的原文，不是 283 份全文搜尋。"
       ],
       "next_action": "向設計單位取得 Cabinet Layout、Rack Elevation 或 Equipment GA 任一正式圖。",
       "sources": [
         { "ref": "SRC-PENDING", "locator": "#31", "cited_original": "XDMRT-TK01-EQD-ESC-0002（設備技術規格書 §3.13、§3.9）" },
         { "ref": "SRC-SLIDES", "locator": "投影片「尺寸與來源衝突，需先釐清」", "cited_original": "SCADA 第一輪文件盤點（FIND-020）" },
-        { "ref": "SRC-AUDIT", "locator": "02「RTU 機櫃到底多大？」", "cited_original": "設計矩陣、白板照片" }
+        { "ref": "SRC-AUDIT", "locator": "02「RTU 機櫃到底多大？」", "cited_original": "設計矩陣、白板照片" },
+        { "ref": "ORIG-SOW6", "locator": "Appendix D，PDF p.32–33" },
+        { "ref": "ORIG-SOW4", "locator": "Appendix D，PDF p.32" },
+        { "ref": "ORIG-ESC0002", "locator": "§3.9 PDF p.37–38；§3.13 PDF p.43；附錄 H p.5；附錄 L p.33、44" },
+        { "ref": "INT-DM", "locator": "「機架與工作站」第 7～13 列" },
+        { "ref": "INT-BIM", "locator": "「機櫃規格與位置配置表」第 4～10 列" }
       ]
     },
     {
       "id": "SPEC-07",
       "category": "spec",
       "title": "前後操作通道 800 mm 不是契約值",
-      "content": "前後操作通道 800 mm 出自 SB12 對照表（外部參考資料），契約未見這個數字。",
+      "content": "前後操作通道 800 mm 出自 SB12 對照表（外部參考資料），原文寫「機櫃前後必須預留 ≥ 800 mm 操作維護通道」。本站在契約第1～9冊、附錄C 與 SoW V6 都沒有找到這個要求。",
       "source_verdict": "簡報：外部參考資料不是契約條文，不能直接當作要求",
-      "status": "UNVERIFIED",
+      "status": "SOURCE CHECKED",
       "applies_when": "草擬配置時只能當比較參考。",
       "limits": [
-        "不可作為送審依據，也不可用來填補 SPEC-03 的缺值。"
+        "不可作為送審依據，也不可用來填補 SPEC-03 的缺值。",
+        "第2冊確有 0.8 m，但對象是背後開門設備背面離牆（E）與機櫃側面離其他設備（G），不是前後操作通道。",
+        "否定性搜尋的範圍是文字擷取檔；圖片中的文字未搜。"
       ],
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「尺寸與來源衝突，需先釐清」", "cited_original": "電纜線架資料 07_F-SCADA 可參考資料（SB12 對照表）" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「尺寸與來源衝突，需先釐清」", "cited_original": "電纜線架資料 07_F-SCADA 可參考資料（SB12 對照表）" },
+        { "ref": "INT-SB12", "locator": "「拉線箱與車站高度建置規範」R16" },
+        { "ref": "ORIG-RFP2", "locator": "4.2.1(10) E、G 項（0.8 m，非前後通道），PDF p.59" }
       ]
     },
     {
       "id": "SPEC-08",
       "category": "spec",
       "title": "UPS 容量與數量：來源各不相同",
-      "content": "合約、設計矩陣、白板的 UPS 數字不同，白板未標單位。報告另找到兩份用電計算表：OCC / 機房用 UPS 為 2×8.5kVA、2×6kVA，與 SoW 的 8500VA、6000VA 吻合；車站部分一份寫 2×1.5kVA，另一份寫 4500VA×2，互相矛盾。報告據此認為 OCC / 機房與車站分屬不同地點，但車站該用 1500 或 4500 VA 仍未解決。",
+      "content": "SoW V6 Appendix F：車站 COMS/SCADA 機房為 Dual UPS source（2x4500VA）16 組；OCC 電視牆 2x8500VA 1 組、設備室與電腦機房 2x6000VA 2 組；各站 TSS 電力室的 2x1500VA 列已刪除。和 V6 不一致的是：設計矩陣（表頭依據 SoW Revision 001）寫 2x1500VA 7 組；內部重新計算表的車站寫 2×1.5kVA。內部數量統計表的車站 4500VA×2 與 V6 相符。白板寫 1500 與 4500，本站未取得白板原檔。",
       "values": [
-        { "item": "SoW 合約", "value": "4500VA × 16 台", "condition": "" },
-        { "item": "Design Matrix", "value": "1500VA × 7 台", "condition": "" },
-        { "item": "白板照片", "value": "1500 與 4500", "condition": "未標單位" },
-        { "item": "用電計算表（車站）", "value": "2×1.5kVA / 4500VA×2", "condition": "兩份表互相矛盾" }
+        { "item": "SoW V6 Appendix F", "value": "2x4500VA × 16 組", "condition": "車站 COMS/SCADA 機房，比對基準版" },
+        { "item": "Design Matrix", "value": "2x1500VA × 7 組", "condition": "與 V6 不一致" },
+        { "item": "白板照片", "value": "1500 與 4500", "condition": "未標單位；本站未取得原檔" },
+        { "item": "內部用電計算表（車站）", "value": "2×1.5kVA / 4500VA×2", "condition": "兩份表互相矛盾；後者與 V6 相符" }
       ],
       "source_verdict": "待確認清單 #32：仍為 CONFLICT / NOT CONFIRMED（地點分屬已確認，車站數值仍衝突）",
       "status": "CONFLICT",
       "applies_when": "UPS 選型、機櫃配置、電力配管計算、數量統計時。",
       "limits": [
-        "不得自行挑一個數字當正式值。"
+        "不得自行挑一個數字當正式值。",
+        "SoW V4 的車站是 2x1500VA；V6 把車站 COMS/SCADA 機房改為 2x4500VA（紅字修訂）。本站以 V6 為比對基準。",
+        "用電計算表與數量統計表是內部工作檔，不是業主或廠商文件；重新計算表本站只取得文字匯出檔。"
       ],
       "next_action": "向設計單位或電力窗口查 UPS Load Calculation、Equipment Load Schedule。",
       "sources": [
         { "ref": "SRC-PENDING", "locator": "#32", "cited_original": "SCADA系統電力纜線線徑與配管重新計算對照表.xlsx；SCADA數量統計.xlsx" },
-        { "ref": "SRC-AUDIT", "locator": "02「UPS 到底要幾台、多大容量？」", "cited_original": "SoW、設計矩陣、白板照片" }
+        { "ref": "SRC-AUDIT", "locator": "02「UPS 到底要幾台、多大容量？」", "cited_original": "SoW、設計矩陣、白板照片" },
+        { "ref": "ORIG-SOW6", "locator": "Appendix F，PDF p.36–37" },
+        { "ref": "INT-DM", "locator": "總覽表 B9；「電力與UPS配電」第 10～16 列" },
+        { "ref": "INT-CALC", "locator": "「UPS容量重新建議總表」與車站明細" },
+        { "ref": "INT-QTY", "locator": "「SCADA Eqiup」第 11～16 列" }
       ]
     },
     {
       "id": "SPEC-09",
       "category": "spec",
       "title": "工作站數量 12 / 17 與 SB16",
-      "content": "設計矩陣總覽表寫 12 台；機架與工作站明細表寫 17 台（小計 19，含印表機 2 台），並列有 SB16。報告引用一份設備清單表 3-2「工作站主機及螢幕 總計 12(24)」= OCC 7 + ERC 2 + 通信機房 1 + 維護用 2，並推算 12 + 16 站 × 2 = 44，與 SoW 的 44 台相符，認為 12 與 17 是不同口徑。",
+      "content": "SoW V6 Appendix E 的工作站共 44 台：機廠 11 台（OCC 7、ERC 2、訓練中心 1、Telecom SCADA 機房 1）、SB10 3 台、SB11～SB15 各 2 台、Phase 2 第 1～10 站各 2 台。設計矩陣總覽表寫 12 台，明細表寫 17 台（小計 19，含印表機 2 台）並列有 SB16，都與 V6 不一致。ESC-0007-A 表 3-2 的 12(24) 是 OCC 7、ERC 2、通訊／SCADA 設備室 1、維護工作站 2，組成也和 V6 的機廠 11 台不同。",
       "source_verdict": "待確認清單 #33：12 vs 17 口徑差異已解開；SB16 仍 NOT CONFIRMED",
-      "status": "TBD",
+      "status": "CONFLICT",
       "applies_when": "工作站數量統計、採購數量、送審設備清單時。",
       "limits": [
-        "「16 站 × 每站 2 台」是報告的推算，本站未見原文。",
-        "SB16 身分未確認前，不得把明細表數量直接用於採購或送審。"
+        "報告推算的「12 + 16 站 × 2 = 44」原文沒有；V6 的組成是 11 + 3 + 10 + 20 = 44。",
+        "SB16 不在 SoW V6 的工作站表內，只出現在設計矩陣明細；身分未確認前，不得把明細表數量用於採購或送審。",
+        "ESC-0007-A 的審查欄未勾選，是送審版本，不是核定版。"
       ],
       "next_action": "向 Hitachi 設計窗口確認 SB16 是正式車站、下一期工程，還是文件殘留。",
       "sources": [
         { "ref": "SRC-PENDING", "locator": "#33", "cited_original": "XDMRT-TK01-EQD-ESC-0007（設備目錄、樣品及圖解零件清單，表3-2，2026/3/24）" },
-        { "ref": "SRC-AUDIT", "locator": "02「工作站要幾台？」", "cited_original": "設計矩陣" }
+        { "ref": "SRC-AUDIT", "locator": "02「工作站要幾台？」", "cited_original": "設計矩陣" },
+        { "ref": "ORIG-SOW6", "locator": "Appendix E，PDF p.34–35" },
+        { "ref": "ORIG-ESC0007", "locator": "表 3-2，PDF p.21（頁碼 3-3）" },
+        { "ref": "INT-DM", "locator": "總覽表 B8；「機架與工作站」第 19～30 列" }
       ]
     },
     {
       "id": "DRW-01",
       "category": "drawing",
       "title": "設備配置平面圖要標示設備維修空間需求",
-      "content": "送審圖面要求：設備配置平面圖要標示「設備維修空間需求」。條文沒有給數字。",
+      "content": "第3冊第3章（供電系統）第(12)款：牽引動力變電站、設備變電站及軌旁的細部設計圖，設備配置平面圖要標示「設備維修空間需求」。條文沒有給數字。",
       "source_verdict": "簡報整理（無數字）",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "SOURCE CHECKED",
       "applies_when": "送審設備配置平面圖自檢。",
       "limits": [
+        "條文在供電系統章節，適用於變電站與軌旁細設圖；第6章 SCADA 沒有同類條文，用於 SCADA 送審時只能作為參考。",
         "維修空間數值沒有量化來源，見 SPEC-03。"
       ],
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 3 點", "cited_original": "第3冊 業主需求書(二) 送審圖說條文" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 3 點", "cited_original": "第3冊 業主需求書(二) 送審圖說條文" },
+        { "ref": "ORIG-RFP3", "locator": "第3章 第(12)款，PDF p.272–273（頁碼 3-6～3-7）" }
       ]
     },
     {
@@ -263,34 +405,40 @@
     {
       "id": "DRW-03",
       "category": "drawing",
-      "title": "機櫃配置圖（Cabinet Layout）缺件",
-      "content": "本應包含機房配置圖的送審文件 XDMRT-TK01-DDR-ESC-0007 在其他 3 份文件中被提到，但檔案本身不在資料夾裡。沒有這張圖，無法確認機櫃內設備、RTU 位置、線路進櫃方式與剩餘空間。",
+      "title": "細設文件 DDR-ESC-0007（安裝）缺件",
+      "content": "細設文件 XDMRT-TK01-DDR-ESC-0007（細設計算與圖紙-安裝）在 ESC-0016-A 硬體規格與 PLN-ESC-0008-A 電纜與光纖配置計畫中被提到，但檔案本身不在資料夾裡。沒有這份文件，無法確認機櫃內設備、RTU 位置、線路進櫃方式與剩餘空間。",
       "source_verdict": "MISSING / NOT FOUND",
       "status": "TBD",
       "applies_when": "檢查機櫃內部配置、RTU 位置、進線方式時。",
       "limits": [
-        "「找不到」只代表這批資料裡沒有，不代表文件不存在。"
+        "「找不到」只代表這批資料裡沒有，不代表文件不存在。",
+        "二手報告寫「其他 3 份文件」提到它；本站回查到的原文是 2 份。",
+        "這份文件是否包含機櫃配置圖（Cabinet Layout），原文只有標題，本站無法確認。"
       ],
       "next_action": "向設計單位或 Hitachi 設計窗口索取 DDR-ESC-0007。",
       "sources": [
         { "ref": "SRC-PENDING", "locator": "#34", "cited_original": "XDMRT-TK01-DDR-ESC-0007（未找到實體檔）" },
-        { "ref": "SRC-AUDIT", "locator": "03 缺件清單", "cited_original": "283 份來源盤點" }
+        { "ref": "SRC-AUDIT", "locator": "03 缺件清單", "cited_original": "283 份來源盤點" },
+        { "ref": "ORIG-ESC0016", "locator": "引用文件清單" },
+        { "ref": "ORIG-PLN0008", "locator": "引用文件清單" }
       ]
     },
     {
       "id": "DRW-04",
       "category": "drawing",
-      "title": "機架立面圖（Rack Elevation）：檔案在，但還沒讀",
-      "content": "對應文件 XDMRT-TK01-DDR-ESC-0005 及其附錄 A 機櫃圖有找到檔案，但 PDF 超過 20MB 讀取上限，內容尚未確認。",
+      "title": "DDR-ESC-0005 是主控台細設，不是機架立面圖",
+      "content": "XDMRT-TK01-DDR-ESC-0005-A 的全名是「細設計算與圖紙-主控台（Console）」，附錄 A 是 Console Drawings（37 頁，主控台前視、側視、俯視圖）。原本把它當成機架立面圖（Rack Elevation）並不正確；機架立面圖對應哪份文件，目前沒有找到。",
       "source_verdict": "找到檔案但尚未讀取",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "UNVERIFIED",
       "applies_when": "確認 RTU 佔用 U 數、PDU / Switch / Server 位置、UPS 是否機架式、剩餘空間時。",
       "limits": [
-        "在讀到內容之前，不得引用該文件的任何數值。"
+        "不得把 DDR-ESC-0005 的內容當成機櫃或機架配置的依據。",
+        "EQD-ESC-0005（機櫃、名牌及字型）可能和機櫃有關，本站未查證。"
       ],
-      "next_action": "拆頁或用可開大檔的工具讀取 DDR-ESC-0005 附錄 A。",
+      "next_action": "向設計單位確認哪份文件提供機架立面圖（Rack Elevation）。",
       "sources": [
-        { "ref": "SRC-PENDING", "locator": "#35", "cited_original": "XDMRT-TK01-DDR-ESC-0005 附錄 A" }
+        { "ref": "SRC-PENDING", "locator": "#35", "cited_original": "XDMRT-TK01-DDR-ESC-0005 附錄 A" },
+        { "ref": "ORIG-DDR0005", "locator": "封面與附錄 A 標題" }
       ]
     },
     {
@@ -318,7 +466,8 @@
       "status": "TBD",
       "applies_when": "判斷任何規格是否可以視為「可施工」時。",
       "limits": [
-        "沒有正式發行圖前，不得把任何規格升級為核准可施工。"
+        "沒有正式發行圖前，不得把任何規格升級為核准可施工。",
+        "卡片列舉的 600×800×2100 與 UPS 容量，已被 SoW V6 修訂（見 SPEC-06、SPEC-08）。"
       ],
       "next_action": "向 Hitachi Rail 文件管控窗口確認。",
       "sources": [
@@ -362,10 +511,11 @@
       "title": "局部 SCADA 模型先行建模，不代表通過碰撞檢核",
       "content": "會議紀錄的內部作業方向：依現有 CAD 圖與對應標高建立局部 SCADA 模型供協調，必要時參考整合模型；先行建模不代表已通過碰撞檢核。",
       "source_verdict": "會議紀錄標為【內部作業方向】",
-      "status": "UNVERIFIED",
+      "status": "SOURCE CHECKED",
       "applies_when": "BIM 建模、對外說明模型狀態時。",
       "limits": [
-        "會議紀錄不是契約證據；檔內會議日期標示待確認。"
+        "會議紀錄不是契約證據；檔內會議日期標示待確認。",
+        "已回查 commit bc90687 的會議紀錄原檔，內容逐句一致；SOURCE CHECKED 只代表紀錄確實這樣寫。"
       ],
       "sources": [
         { "ref": "SRC-MINUTES", "locator": "核心決議與作業方向 第 2 點", "cited_original": "BIM 會議" }
@@ -380,7 +530,8 @@
       "status": "TBD",
       "applies_when": "開始建模、套圖、碰撞檢核前。",
       "limits": [
-        "基準未確認前完成的模型，座標與標高可能需要重做。"
+        "基準未確認前完成的模型，座標與標高可能需要重做。",
+        "已回查會議紀錄原檔，三點內容一致；原文第 3 點另有「最新交付里程碑待確認」，本卡未收。"
       ],
       "sources": [
         { "ref": "SRC-MINUTES", "locator": "爭議未決事項 第 1–3 點", "cited_original": "BIM 會議" }
@@ -395,7 +546,8 @@
       "status": "TBD",
       "applies_when": "收到外部模型後、開始建模前。",
       "limits": [
-        "會議紀錄不是契約證據。"
+        "會議紀錄不是契約證據。",
+        "已回查會議紀錄原檔，內容一致。"
       ],
       "sources": [
         { "ref": "SRC-MINUTES", "locator": "核心決議第 3 點；待辦事項第 1–2 列", "cited_original": "BIM 會議" }
@@ -405,15 +557,16 @@
       "id": "SUB-01",
       "category": "submission",
       "title": "界面文件要包含機櫃空間及電源供應需求",
-      "content": "第3冊第6章第13(3)條：界面文件要包含「機櫃空間及電源供應」需求。條文沒有給數字。",
+      "content": "第3冊第6章 6.3「監控設備與骨幹傳輸網路之界面」第(3)款：界面文件要包含「機櫃空間及電源供應」需求。條文沒有給數字。",
       "source_verdict": "簡報整理（無數字）",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "SOURCE CHECKED",
       "applies_when": "準備界面文件送審時。",
       "limits": [
-        "本站未回查條文原文。"
+        "簡報寫「第6章第13(3)條」；回查原文應為 6.3(3)，6.2 第(13)款是伺服器功能。"
       ],
       "sources": [
-        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 2 點", "cited_original": "第3冊 業主需求書(二) 第6章第13(3)條" }
+        { "ref": "SRC-SLIDES", "locator": "投影片「第3冊查核」第 2 點", "cited_original": "第3冊 業主需求書(二) 第6章第13(3)條" },
+        { "ref": "ORIG-RFP3", "locator": "6.3(3)，PDF p.557（頁碼 6-8）" }
       ]
     },
     {
@@ -425,10 +578,12 @@
       "status": "SOURCE CHECK REQUIRED",
       "applies_when": "送審文件需要引用交換器規格時。",
       "limits": [
-        "「準確」是核實報告的結論；本站沒有原廠 PDF，未重新核對。"
+        "本站已回查原廠 PDF：卡片列的 8 個項目原文都有對應欄位；但沒有取得摘要本身，無法確認「準確」。",
+        "原文尺寸寫「43 公分 × 438.5 公分 × 460 公分」，與同一行的 1.69 吋（約 43 mm）不符，原文單位疑誤。"
       ],
       "sources": [
-        { "ref": "SRC-VERIFY", "locator": "「核對準確，可直接引用」第 1 份", "cited_original": "XDMRT-TK01-EQD-ESC-0002 附錄J 交換器製造商資料表" }
+        { "ref": "SRC-VERIFY", "locator": "「核對準確，可直接引用」第 1 份", "cited_original": "XDMRT-TK01-EQD-ESC-0002 附錄J 交換器製造商資料表" },
+        { "ref": "ORIG-ESC0002", "locator": "附錄 J（4 頁）" }
       ]
     },
     {
@@ -453,14 +608,17 @@
       "title": "附錄 M 突波保護器摘要：含錯誤與編造段落",
       "content": "報告指出摘要有 4 處問題：(1) Type2 斷路器寫 C40~C63A，原文表格只到 C40A/C50A，C63A 來自另一張保險絲表；(2) 「NG125N/H C80A」中 NG125H C80A 型號全文未出現，原文主力是 NSXm/NSX 系列；(3) 「Type2→Type3 需 5~10m」過度簡化，原文為逐型號配對，0 m 到 10 m 都有；(4) 「本專案採用…」整段在原文查無「本專案」「L/N」「MOV」「GDT」字樣，屬編造。",
       "source_verdict": "部分錯誤",
-      "status": "SOURCE CHECK REQUIRED",
+      "status": "SOURCE CHECKED",
       "applies_when": "引用 SPD 搭配斷路器、級間距離，或宣稱專案採用方案時。",
       "limits": [
         "斷路器搭配數字送審前需重新核對原文表格。",
-        "若專案確實採用某方案，需要電力單線圖或設備規格文件另行佐證，不能以原廠通用型錄代替。"
+        "若專案確實採用某方案，需要電力單線圖或設備規格文件另行佐證，不能以原廠通用型錄代替。",
+        "已回查附錄 M 原文，4 點都一致：C63A 未出現（63 A 只見於 p.7 保險絲表）；NG125H C80A 未出現（p.6 為 NG125N C80 A）；p.10 距離表為 0～10 m 逐型號配對；「本專案」「L/N」「MOV」「GDT」均未出現。",
+        "否定性搜尋只限 PDF 文字層，圖片中的文字未搜。"
       ],
       "sources": [
-        { "ref": "SRC-VERIFY", "locator": "「混有錯誤或編造內容」第 1 份", "cited_original": "XDMRT-TK01-EQD-ESC-0002 附錄M 突波保護器製造商資料表" }
+        { "ref": "SRC-VERIFY", "locator": "「混有錯誤或編造內容」第 1 份", "cited_original": "XDMRT-TK01-EQD-ESC-0002 附錄M 突波保護器製造商資料表" },
+        { "ref": "ORIG-ESC0002", "locator": "附錄 M p.5–7、10" }
       ]
     },
     {
@@ -473,10 +631,12 @@
       "applies_when": "報價、送審或對外提供 BoQ 金額時。",
       "limits": [
         "公開網站未轉錄金額；正確數字請回查核實報告與 BoQ 原檔。",
-        "報告建議送審或報價前先修正，並與報價窗口確認總價只算一次。"
+        "報告建議送審或報價前先修正，並與報價窗口確認總價只算一次。",
+        "已回查 BoQ 原檔結構：GROSS TOTAL 公式包含 PRELIMS 各列；專案管理費為單價乘以 375 個工作天；In-house Supports 列存在。「配電盤加總偏低」需要金額與摘要，本站無法驗證。"
       ],
       "sources": [
-        { "ref": "SRC-VERIFY", "locator": "「混有錯誤或編造內容」第 2 份", "cited_original": "Installation RFP BoQ - xidong SCADA v4_v0817v2.xlsx" }
+        { "ref": "SRC-VERIFY", "locator": "「混有錯誤或編造內容」第 2 份", "cited_original": "Installation RFP BoQ - xidong SCADA v4_v0817v2.xlsx" },
+        { "ref": "ORIG-BOQ", "locator": "「Xidong」工作表 第 9、10、42 列（只看公式與標籤）" }
       ]
     },
     {
@@ -488,7 +648,8 @@
       "status": "SOURCE CHECK REQUIRED",
       "applies_when": "任何摘要要引用到送審、報價或採購時。",
       "limits": [
-        "4 份的結果不能推論其他摘要的錯誤比例。"
+        "4 份的結果不能推論其他摘要的錯誤比例。",
+        "回查結果：SUB-04、SUB-05 的錯誤大致有原文支持；SUB-02、SUB-03 的「準確」因缺摘要或原文，無法驗證。"
       ],
       "sources": [
         { "ref": "SRC-VERIFY", "locator": "頁首狀態列與結論", "cited_original": "4 份 AI 摘要 vs 原始文件" }
@@ -503,7 +664,9 @@
       "status": "UNVERIFIED",
       "applies_when": "引用白板上的 RTU-540、19 吋、42U 等內容時。",
       "limits": [
-        "不得把白板內容寫成已核准規格。"
+        "不得把白板內容寫成已核准規格。",
+        "「Layer C」是第一輪文件盤點自訂的證據分層（人工證據，不得寫入 baseline），不是原文標示；「Preliminary / Approved: No」的出處本站未找到。",
+        "本站未取得白板原檔。"
       ],
       "sources": [
         { "ref": "SRC-AUDIT", "locator": "04「白板照片能信到什麼程度」", "cited_original": "WHITEBOARD-PHOTO-001" }
